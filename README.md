@@ -12,4 +12,7 @@ A few major highlights from the journey shared include:
 4. Rebound with new ideas in case of failure. Reflect, learn to adapt and plan your return.  
 5. Mentors and Support Systems are available (IEDC, KSUM, NIT, IIMK, IEEE, Kerala Agricultural University, KTU). Reach out to them.  
 6. Teams - Team members augment your skill sets. Not necessarily friends.  
-7. Pivoting for market fit- Identifying demand for Automation is higher. Continuous evolution till market acceptance. 
+7. Pivoting for market fit- Identifying demand for Automation is higher. Continuous evolution till market acceptance.
+
+More details can be found in the Notes  
+https://github.com/AI-Meetup-Community/Topic-Entrepreneurship/blob/main/doc/Campus%20Entrepreneurship%20and%20Farm%20Automation%20Session%202%20Notes.pdf  

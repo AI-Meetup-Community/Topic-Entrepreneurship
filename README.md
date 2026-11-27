@@ -15,4 +15,4 @@ A few major highlights from the journey shared include:
 7. Pivoting for market fit- Identifying demand for Automation is higher. Continuous evolution till market acceptance.
 
 More details can be found in the Notes  
-https://github.com/AI-Meetup-Community/Topic-Entrepreneurship/blob/main/doc/Campus%20Entrepreneurship%20and%20Farm%20Automation%20Session%202%20Notes.pdf  
+<a href="https://github.com/AI-Meetup-Community/Topic-Entrepreneurship/blob/main/doc/Campus%20Entrepreneurship%20and%20Farm%20Automation%20Session%202%20Notes.pdf">Link To Notes</a>  
